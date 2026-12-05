@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Chronos – Working-time logger</title>
+  <desc id="desc">A clock face with a logged time segment.</desc>
+  <defs>
+    <linearGradient id="background" x1="34" y1="22" x2="222" y2="234" gradientUnits="userSpaceOnUse"><stop stop-color="#18344A"/><stop offset="1" stop-color="#091824"/></linearGradient>
+    <linearGradient id="accent" x1="51" y1="47" x2="208" y2="207" gradientUnits="userSpaceOnUse"><stop stop-color="#9CBCFF"/><stop offset="1" stop-color="#2F6BF0"/></linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#background)"/>
+  <rect x="112" y="30" width="32" height="20" rx="7" fill="url(#accent)"/>
+  <path d="m186 60 14 14" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-width="14"/>
+  <circle cx="128" cy="140" r="82" fill="none" stroke="url(#accent)" stroke-width="16"/>
+  <circle cx="128" cy="140" r="62" fill="#143345"/>
+  <path d="M128 140V78a62 62 0 0 1 59.7 45.4Z" fill="#2F6BF0" opacity=".55"/>
+  <g fill="none" stroke="#9CBCFF" stroke-linecap="round">
+    <path d="M128 140V94" stroke-width="12"/>
+    <path d="m128 140 30 18" stroke-width="12"/>
+  </g>
+  <circle cx="128" cy="140" r="10" fill="#9CBCFF"/>
+</svg>
